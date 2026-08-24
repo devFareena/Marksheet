@@ -1,0 +1,17 @@
+
+body{
+    background-color: rgb(244, 237, 212);
+}
+h1{
+    color: rgb(66, 43, 23);
+}
+th{
+    color: rgba(15, 15, 24, 0.279);
+}
+#intro{
+    background-color: dimgray;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#italic{
+    font-style: italic;
+}
